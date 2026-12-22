@@ -1,0 +1,453 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#18091f">
+
+    <title>A Birthday Surprise</title>
+
+   <link rel="stylesheet" href="style.css?v=20261217-1">
+</head>
+
+<body>
+
+<audio id="birthdayMusic" preload="auto">
+    <source src="music/BirthdaySong.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MAGICAL STAR BACKGROUND -->
+
+<div class="global-stars">
+
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+    <span>✦</span>
+
+    <span>✧</span>
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>⋆</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>⋆</span>
+    <span>✧</span>
+
+</div>
+<main class="screen" id="firstScreen">
+
+    <div class="gift-card">
+
+        <div class="gift-icon">🎁</div>
+
+        <p class="small-text">
+            A SURPRISE FOR YOU
+        </p>
+
+        <h1>NAME💖</h1>
+
+        <p class="sub-text">
+            This is for you NICKNAME(NAME) 💖
+        </p>
+
+    </div>
+
+    <button id="unwrapBtn">
+        Unwrap It ✨
+    </button>
+
+    <p class="sound-text">
+        🔊 Sound on for the full magic
+    </p>
+
+</main>
+
+
+<!-- A LITTLE SURPRISE -->
+
+<div id="animationScreen" class="hidden">
+    <div class="surprise-stars" aria-hidden="true">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+</div>
+
+    <div class="animation-content">
+
+        <div class="animation-gift">🎁</div>
+
+        <h2>A Little Surprise ✨</h2>
+
+        <p>
+            Something special is waiting for you 💖
+        </p>
+
+        <button id="animationNextBtn">
+            Next ➡️
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- INTERACTIVE BIRTHDAY GIFT -->
+
+<div id="interactiveScreen" class="hidden">
+
+    <iframe id="interactiveFrame" src="./interactive/dist/index.html"></iframe>
+
+</div>
+
+
+<!-- MEMORIES SCREEN -->
+
+<div id="memoriesScreen" class="hidden">
+
+    <div class="memories-content">
+
+        <p class="memories-small">
+            A COLLECTION OF SPECIAL MOMENTS
+        </p>
+
+        <h1>A Little World of Memories🦋</h1>
+
+        <p class="memories-description">
+            
+        </p>
+
+
+        <!-- PHOTO GALLERY -->
+
+        <section class="memory-section">
+
+            <h2 class="photo-heading">Little Moments of Magic 🌸</h2>
+
+            <div class="photo-gallery slideshow">
+
+    <button id="prevPhoto" class="slide-btn" type="button">
+        &#10094;
+    </button>
+
+    <div class="photo-card">
+
+    <!-- PHOTO -->
+    <img
+        id="slideshowImage"
+        src="media/photos/photo.jpg"
+        alt="Special Memory"
+    >
+
+    <!-- MESSAGE DIRECTLY BELOW PHOTO -->
+    <p id="photoMessage" class="photo-message"></p>
+
+</div>
+
+    <button id="nextPhoto" class="slide-btn" type="button">
+        &#10095;
+    </button>
+
+</div>
+
+<p id="photoCounter">1 / 3</p>
+
+        </section>
+
+<button id="memoriesNextBtn">
+    Continue ➡️
+</button>
+</div>
+
+</div>
+
+
+
+<!-- MAKE A WISH SCREEN -->
+
+<div id="surpriseScreen" class="hidden">
+
+    <div id="wishConfetti"></div>
+
+    <div class="cake-screen">
+
+        <p class="cake-title">
+            Make a wish... ✨
+        </p>
+
+        <div class="cake">
+
+            <div class="candle">
+
+                <div class="flame">
+                    🔥
+                </div>
+
+            </div>
+
+            <div class="cake-top"></div>
+
+            <div class="cake-body">
+                🎂
+            </div>
+
+        </div>
+
+        <p class="cake-message">
+            Close your eyes and make a wish...💖
+        </p>
+
+        <button id="blowBtn">
+            Make a Wish ✨
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- HAPPY BIRTHDAY SCREEN -->
+
+<div id="birthdayScreen" class="hidden">
+
+    <div class="confetti-container">
+
+        <span>🎉</span>
+        <span>✨</span>
+        <span>🎊</span>
+        <span>✨</span>
+        <span>🎉</span>
+        <span>💫</span>
+        <span>🎊</span>
+        <span>✨</span>
+
+    </div>
+
+
+    <div class="balloons">
+
+        <div class="balloon balloon1">🎈</div>
+        <div class="balloon balloon2">🎈</div>
+        <div class="balloon balloon3">🎈</div>
+        <div class="balloon balloon4">🎈</div>
+
+    </div>
+
+
+    <div class="hearts">
+
+        <span>❤️</span>
+        <span>💖</span>
+        <span>💕</span>
+        <span>💗</span>
+        <span>❤️</span>
+
+    </div>
+
+
+    <div class="birthday-content">
+
+        <div class="confetti-title">
+            🎉 ✨ 🎊
+        </div>
+
+        <h2>HAPPY</h2>
+
+        <h3>BIRTHDAY!</h3>
+
+        <p>
+            Many More Happy Returns Of The Day NICKNAME(NAME)....💖
+        </p>
+
+        <div class="birthday-emoji">
+            🎂 🎈 🎁
+        </div>
+
+        <button id="openLetterBtn">
+            One More Beautiful Moment 🌹
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- FIREWORKS + MEMORY VIDEO SCREEN -->
+
+<div id="fireworksScreen" class="hidden fireworks-screen">
+
+    <canvas id="fireworksCanvas"></canvas>
+
+<div class="fireworks-hearts" aria-hidden="true">
+    <span>♡</span>
+    <span>💗</span>
+    <span>♡</span>
+    <span>💖</span>
+    <span>♡</span>
+    <span>💕</span>
+    <span>♡</span>
+    <span>💗</span>
+</div>
+
+
+    <div class="fireworks-content">
+
+        <p class="fireworks-small">A LITTLE SURPRISE BEFORE YOUR LETTER ✨</p>
+
+        <h1>A Few More Memories... 💖</h1>
+
+        <p class="fireworks-description">
+            Some moments are worth watching again and again...
+        </p>
+
+        <div class="letter-memory-card">
+
+            <video id="letterMemoryVideo"
+                   controls
+                   preload="metadata"
+                   playsinline>
+                <source src="media/videos/letter-memory.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+        </div>
+
+        <p class="fireworks-caption">
+            A little collection of beautiful moments 🦋
+        </p>
+
+        <button id="letterContinueBtn">
+            One Last Surprise 💌
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- FINAL LETTER SCREEN -->
+
+<div id="letterScreen" class="hidden">
+
+<div class="stars" aria-hidden="true">
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+    <span>✦</span>
+    <span>✧</span>
+</div>
+
+<div class="floating-hearts" aria-hidden="true">
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+</div>
+
+
+    <div class="floating-hearts">
+
+        <span>💖</span>
+        <span>💕</span>
+        <span>❤️</span>
+        <span>💗</span>
+        <span>💖</span>
+        <span>💕</span>
+        <span>❤️</span>
+        <span>💗</span>
+
+    </div>
+
+
+   
+<div class="letter-content">
+
+    <!-- ENVELOPE ANIMATION -->
+    <div class="letter-envelope" id="letterEnvelope">
+
+        <div class="envelope-back"></div>
+
+        <div class="envelope-paper"></div>
+
+        <div class="envelope-flap"></div>
+
+        <div class="envelope-front"></div>
+
+        <div class="envelope-seal">💌</div>
+
+    </div>
+
+    <!-- LETTER PAPER -->
+    <div class="letter-paper" id="letterPaper">
+       <div class="letter-icon">💌</div>
+       <div class="writing-pen" id="writingPen">✒️</div>
+        <p class="letter-small">
+            A LITTLE MESSAGE FOR YOU 💖
+        </p>
+
+        <h2>NICKNAME...!💖</h2>
+
+        <p class="letter-text" id="typingText"></p>
+
+        <p class="letter-text" id="typingText2"></p>
+
+        <div class="letter-ending">
+            Happy Birthday! 🎂💖
+        </div>
+
+        <button id="closeGiftBtn">
+            Close Gift 💖
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js?v=20261217-1"></script>
+
+</body>
+</html>
